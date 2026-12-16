@@ -1,103 +1,144 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Benjamin | Portfolio</title>
-    <link rel="stylesheet" href="./style.css" />
+
+    <title>Benyamin | Python Developer</title>
+
+    <link rel="stylesheet" href="./style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
     <header class="h-navbar">
-        <a href="#home">Benjamin</a>
+        <a href="#home">Benyamin</a>
+
         <nav class="navbar">
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
+
     <main id="home">
+
         <section class="hero">
-            <h1>Hello, I'm Benjamin</h1>
-            <p>I'm building practical projects with Python and exploring web development, one project at a time.</p>
+            <h1>Hello, I'm Benyamin</h1>
+            <p>
+                I'm a Python developer building practical applications
+                and exploring web development.
+            </p>
             <a class="btn-primary" href="#projects">View My Projects</a>
         </section>
+
         <section id="about">
-            <h2>About</h2>
-            <p>I'm an aspiring Python developer focused on building practical applications and improving my problem-solving skills. This portfolio showcases my projects and progress as I continue learning software development.
-</p>
+            <h2>About Me</h2>
+            <p>
+                I'm a Python developer focused on building practical
+                applications and web projects. I enjoy solving problems,
+                learning new technologies, and turning ideas into
+                functional software.
+            </p>
         </section>
+
         <section id="projects">
-            <h2>Projects</h2>
+            <h2>My Projects</h2>
 
-    <div class="projects">
+            <div class="projects">
 
-        <article class="project-card">
-            <h3>Rain Alert</h3>
-            <p>A Python application that checks weather conditions and sends alerts.</p>
-            <a href="https://github.com/BenyaminAltayeb/rain_alert"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
-        </article>
+                <article class="project-card">
+                    <h3>Rain Alert</h3>
+                    <p>
+                        A Python application that checks weather conditions
+                        and sends alerts when rain is expected.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/BenyaminAltayeb/rain_alert"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </article>
 
-        <article class="project-card">
-            <h3>Habit Tracker</h3>
-            <p>A Python application that tracks habits.</p>
-            <a href="https://github.com/BenyaminAltayeb/habit-tracker"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
-        </article>
+                <article class="project-card">
+                    <h3>Habit Tracker</h3>
+                    <p>
+                        A Python application for tracking daily habits
+                        and monitoring personal progress.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/BenyaminAltayeb/habit-tracker"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </article>
 
-        <article class="project-card">
-            <h3>Todo List</h3>
-            <p>
-                A task management web application built with Flask.
-                Users can create, edit, delete, prioritize, and track tasks.
-            </p>
-            <p>
-                <strong>Technologies:</strong>
-                Python, Flask, SQLAlchemy, PostgreSQL, Bootstrap.
-            </p>
-            <a href="https://github.com/BenyaminAltayeb/todo-list-flask"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://todo-list-flask-production-d3faa01a.up.railway.app"
-               target="_blank" rel="noopener noreferrer">Live Demo</a>
-        </article>
+                <article class="project-card">
+                    <h3>Todo List</h3>
+                    <p>
+                        A task management web application built with Flask.
+                        Users can create, edit, delete, prioritize,
+                        and track their tasks.
+                    </p>
+                    <p>
+                        <strong>Technologies:</strong>
+                        Python, Flask, SQLAlchemy, PostgreSQL, Bootstrap.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/BenyaminAltayeb/todo-list-flask"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://todo-list-flask-production-d3faa01a.up.railway.app"
+                           target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    </div>
+                </article>
 
-        <article class="project-card">
-            <h3>Cafe Finder</h3>
-            <p>
-                A web application that helps users discover cafes
-                suitable for remote work. Users can search, filter,
-                add, edit, and delete cafe listings.
-            </p>
-            <p>
-                <strong>Technologies:</strong>
-                Python, Flask, PostgreSQL, SQLAlchemy, WTForms,
-                Bootstrap 5, Pytest.
-            </p>
-            <a href="https://github.com/BenyaminAltayeb/cafe-finder"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://cafe-finder-2rad.onrender.com/"
-               target="_blank" rel="noopener noreferrer">Live Demo</a>
-        </article>
+                <article class="project-card">
+                    <h3>Cafe Finder</h3>
+                    <p>
+                        A web application that helps users discover cafes
+                        suitable for remote work. Users can search, filter,
+                        add, edit, and delete cafe listings.
+                    </p>
+                    <p>
+                        <strong>Technologies:</strong>
+                        Python, Flask, PostgreSQL, SQLAlchemy, WTForms,
+                        Bootstrap 5, Pytest.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/BenyaminAltayeb/cafe-finder"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://cafe-finder-2rad.onrender.com/"
+                           target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    </div>
+                </article>
 
-    </div>
-</section>
+            </div>
+        </section>
+
         <section id="contact">
             <h2>Contact</h2>
-            <a class="btn-primary" href="mailto:benyamin.altayeb@gmail.com">Email Me</a>
+            <a class="btn-primary" href="mailto:benyamin.altayeb@gmail.com">
+                Email Me
+            </a>
         </section>
+
     </main>
+
     <footer>
-        <p>© 2026 Benjamin. All rights reserved.</p>
+        <p>© 2026 Benyamin. All rights reserved.</p>
+
         <div>
-        <a href="https://github.com/BenyaminAltayeb">GitHub</a>
-        <a href="#home">Back to top</a>
+            <a href="https://github.com/BenyaminAltayeb"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#home">Back to top</a>
         </div>
     </footer>
+
 </body>
 </html>
